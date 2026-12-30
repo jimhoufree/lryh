@@ -1,0 +1,23 @@
+{
+  "name": "lazy-rings",
+  "version": "1.0.0",
+  "description": "懒人圆环 - 记录你的悠闲生活",
+  "main": "main.js",
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "dev:app": "uni -p app",
+    "build:app": "uni build -p app"
+  },
+  
+  "keywords": [
+    "uniapp",
+    "lazy-rings",
+    "小程序",
+    "懒人圆环"
+  ],
+  "author": "",
+  "license": "MIT"
+}
